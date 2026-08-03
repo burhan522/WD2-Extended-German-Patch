@@ -1,0 +1,95 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║         WATCH_DOGS 2: EXTENDED  -  DEUTSCH-PATCH  (Community)           ║
+║         Deutsche Uebersetzung fuer die Mod "WD2 Extended" 2.5.0.0        ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+WD2 Extended (WD2E) ersetzt intern ALLE Sprachen durch Englisch - deshalb ist
+das Menue mit der Mod immer englisch, egal welche Sprache eingestellt ist.
+Dieser Patch legt die deutsche Textdatei wieder ueber die Mod: das komplette
+Spiel (Menues, Untertitel, Item-/Waffen-/Fahrzeugnamen, Missionen) UND die
+neuen WD2E-Menuepunkte erscheinen auf Deutsch.
+
+  - 48.138 Original-Texte = echte Ubisoft-Deutsch-Uebersetzung aus dem Spiel
+  - 2.270 neue WD2E-Texte  = eigens uebersetzt (Mod-Menue, Fotomodus usw.)
+  - Sprachausgabe/Audio bleibt unveraendert (die fasst der Patch nicht an)
+
+
+──────────────────────────────────────────────────────────────────────────
+ VORAUSSETZUNGEN
+──────────────────────────────────────────────────────────────────────────
+  1. Watch Dogs 2 mit installierter Mod "WD2 Extended 2.5.0.0"
+     (also: data_win64\patch3.dat + patch3.fat sind die WD2E-Dateien)
+  2. Spielsprache = Deutsch (so, wie du auch deutsche Untertitel bekaemst)
+  3. Windows mit PowerShell (ist ueberall dabei - KEIN Python noetig)
+
+
+──────────────────────────────────────────────────────────────────────────
+ INSTALLIEREN  (2 Wege - such dir einen aus)
+──────────────────────────────────────────────────────────────────────────
+  WICHTIG: Watch Dogs 2 VORHER komplett schliessen!
+
+  Weg A - Doppelklick:
+     1. Doppelklick auf  INSTALL_Deutsch.bat
+     2. Falls der Spielordner nicht automatisch gefunden wird, den Pfad zum
+        Watch-Dogs-2-Ordner eingeben (der mit den Unterordnern "bin" und
+        "data_win64"), z.B.  D:\games\Watch Dogs 2
+     3. "FERTIG!" abwarten - Spiel starten - alles deutsch.
+
+  Weg B - Drag & Drop:
+     Deinen Watch-Dogs-2-Ordner einfach auf  INSTALL_Deutsch.bat  ziehen.
+
+  (Bei einer Windows-SmartScreen-Meldung: "Weitere Informationen" ->
+   "Trotzdem ausfuehren". Das Skript ist reiner Text - siehe install_de.ps1.)
+
+
+──────────────────────────────────────────────────────────────────────────
+ RUECKGAENGIG MACHEN (zurueck zu Englisch)
+──────────────────────────────────────────────────────────────────────────
+  Doppelklick auf  UNINSTALL_Deutsch.bat   (Spiel vorher schliessen)
+  -> stellt die englische WD2E-Version sofort wieder her.
+
+
+──────────────────────────────────────────────────────────────────────────
+ WIE ES FUNKTIONIERT (fuer Neugierige - 100% umkehrbar & sicher)
+──────────────────────────────────────────────────────────────────────────
+  Die riesige patch3.dat (~1,1 GB) wird NICHT ueberschrieben. Die deutsche
+  Textdatei (main_german.loc, ~3 MB) wird nur hinten drangehaengt und EIN
+  Eintrag in der winzigen patch3.fat wird darauf umgebogen ("Append &
+  Repoint"). Vor der Aenderung wird patch3.fat als patch3.fat.bak gesichert.
+  UNINSTALL spielt dieses Backup zurueck - das war's.
+
+
+──────────────────────────────────────────────────────────────────────────
+ HINWEISE / BEKANNTES
+──────────────────────────────────────────────────────────────────────────
+  - Nur fuer WD2 Extended 2.5.0.0 gebaut. Bei anderen WD2E-Versionen koennen
+    einzelne neue Mod-Texte abweichen oder leer sein.
+  - Ein paar Sonderzeichen, die WD2 im Deutsch-Zeichensatz nicht kennt, werden
+    ersetzt (z.B. (R) statt ®, - statt Aufzaehlungspunkt). Rein kosmetisch.
+  - Aktualisiert/reinstalliert man WD2E, ueberschreibt das patch3 -> danach
+    einfach den Patch erneut ausfuehren.
+  - EAC: patch3 ist durch WD2E ohnehin schon modifiziert; dieser Patch aendert
+    daran nichts Grundsaetzliches.
+
+
+──────────────────────────────────────────────────────────────────────────
+ INHALT DES ORDNERS
+──────────────────────────────────────────────────────────────────────────
+  INSTALL_Deutsch.bat     -> installieren (Doppelklick / Drag&Drop)
+  UNINSTALL_Deutsch.bat   -> rueckgaengig
+  install_de.ps1          -> das eigentliche Installer-Skript (PowerShell)
+  uninstall_de.ps1        -> das Deinstallations-Skript
+  main_german.loc         -> die deutsche Uebersetzung (die eigentlichen Texte)
+  LIESMICH.txt            -> diese Datei
+  README_EN.txt           -> English instructions
+
+
+──────────────────────────────────────────────────────────────────────────
+ CREDITS
+──────────────────────────────────────────────────────────────────────────
+  - Mod "WATCH_DOGS 2: Extended": HeySlickThatsMe
+  - Original-Spieltexte (Deutsch): (c) Ubisoft (aus dem Spiel extrahiert)
+  - Deutsche Uebersetzung der WD2E-Zusatztexte + Patcher: Community
+
+  Du brauchst ein legales Watch Dogs 2 + die WD2E-Mod. Keine Gewaehr; Nutzung
+  auf eigene Verantwortung (aber dank Backup/UNINSTALL voll umkehrbar).
